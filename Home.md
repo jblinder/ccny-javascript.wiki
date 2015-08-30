@@ -6,8 +6,8 @@ Website: [justinblinder.com/teaching/js2015](http://justinblinder.com/teaching/j
 Location: Compton Goethals Hall CG121  
 Instructor: [Justin Blinder](http://justinblinder.com/)
 
-## [Syllabus](https://github.com/jblinder/ccny-javascript/wiki/Syllabus)
-## [Code](https://github.com/jblinder/ccny-javascript/)
+#### [Syllabus](https://github.com/jblinder/ccny-javascript/wiki/Syllabus)
+#### [Code](https://github.com/jblinder/ccny-javascript/)
 ## Course Schedule
 Week  | Date  | Topic 
 ------------- | ------------- | ------------- 
